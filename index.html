@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Lovers Only · a journal of love poetry</title>
-<meta name="claude:search" content="A one-page website for a journal of love poetry. A heavy oxblood Garamond masthead with an italic second word, set on a rumpled pink cotton sheet folded down,, a short tagline, a photograph of a white lace bridal outfit with a belt buckle, a short manifesto letter and a contact email, on a blush-pink ground with an oxblood masthead.">
+<meta name="claude:search" content="A one-page website for a journal of love poetry. A heavy oxblood serif masthead with an italic second word,, a short tagline, a photograph of a white lace bridal outfit with a belt buckle, a short manifesto letter and a contact email, on a blush-pink ground with an oxblood masthead.">
 <meta name="description" content="A journal of love poetry and things that taste like love poetry.">
 <meta name="theme-color" content="#f6dfe2">
 <meta property="og:type" content="website">
@@ -20,7 +20,7 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,800;1,400;1,800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Fraunces:ital,opsz,wght@0,9..144,900;1,9..144,900&display=swap" rel="stylesheet">
 <style>
   :root {
     color-scheme: light;
@@ -51,26 +51,18 @@
     padding: 0 max(1.4rem, env(safe-area-inset-right)) max(2.5rem, env(safe-area-inset-bottom)) max(1.4rem, env(safe-area-inset-left));
   }
   header {
-    margin: 0 calc(50% - 50vw) -6px;
+    padding-top: max(3.25rem, env(safe-area-inset-top));
     text-align: center;
-  }
-  .sheet {
-    padding: max(3rem, env(safe-area-inset-top)) 1.4rem 2.2rem;
-    background: var(--blush) url("sheet.jpg") center bottom / 2400px auto no-repeat;
-  }
-  .hem {
-    height: 84px;
-    margin-bottom: -28px;
-    background: url("sheet-fold.png") center top / 2400px 84px no-repeat;
   }
   h1 {
     margin: 0;
     color: var(--oxblood);
-    font-family: "EB Garamond", Garamond, "Times New Roman", serif;
-    font-weight: 800;
-    font-size: clamp(3.8rem, 18vw, 10.5rem);
+    font-family: "Fraunces", "Bodoni 72", Georgia, serif;
+    font-weight: 900;
+    font-optical-sizing: auto;
+    font-size: clamp(3.6rem, 17vw, 10.5rem);
     line-height: .9;
-    letter-spacing: -0.045em;
+    letter-spacing: -0.04em;
     word-spacing: 0.06em;
     white-space: nowrap;
   }
@@ -134,7 +126,7 @@
     }
     figure { grid-area: photo; position: sticky; top: 2.5rem; }
     figure img { max-width: none; }
-    header { grid-area: head; margin-bottom: 1rem; }
+    header { grid-area: head; margin-bottom: 1.5rem; }
     h1 { font-size: clamp(5.5rem, 10.5vw, 9.5rem); }
     .letter { grid-area: letter; max-width: none; margin: -0.2rem 0 0; }
     footer { grid-area: foot; margin-top: 2.5rem; }
@@ -144,11 +136,8 @@
 <body>
 <div class="page">
   <header>
-    <div class="sheet">
-      <h1>Lovers <em>Only</em></h1>
-      <p class="tagline">a journal of love poetry and things that taste like love poetry</p>
-    </div>
-    <div class="hem"></div>
+    <h1>Lovers <em>Only</em></h1>
+    <p class="tagline">a journal of love poetry and things that taste like love poetry</p>
   </header>
   <figure>
     <img src="lovers-only.jpg" width="664" height="890" alt="A white lace bustier, pearls and crosses, and a belt buckle that reads LOVERS ONLY">
