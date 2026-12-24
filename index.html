@@ -4,97 +4,144 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Lovers Only · a journal of love poetry</title>
+<meta name="claude:search" content="A one-page website for a journal of love poetry. A heavy black serif masthead with an italic second word, a short tagline, a photograph of a white lace bridal outfit with a belt buckle, a short manifesto letter and a contact email, on a warm bridal-white ground.">
 <meta name="description" content="A journal of love poetry and things that taste like love poetry.">
-<meta name="theme-color" content="#f7f1ec">
+<meta name="theme-color" content="#fbf8f4">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Lovers Only">
 <meta property="og:description" content="A journal of love poetry and things that taste like love poetry.">
 <meta property="og:url" content="https://loversonly.xyz/">
-<meta property="og:image" content="https://loversonly.xyz/share.png">
+<meta property="og:image" content="https://loversonly.xyz/share.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="/favicon.ico" sizes="any">
-<link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital@0;1&family=Playfair+Display:ital@0;1&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Playfair+Display:ital,wght@0,900;1,900&display=swap" rel="stylesheet">
 <style>
   :root {
-    --paper: #f7f1ec;
-    --oxblood: #751c2e;
-    --rose: #8c6166;
+    color-scheme: light;
+    --paper: #fbf8f4;
+    --ink: #17121a;
+    --soft: #6e6166;
+    --red: #b8132e;
   }
-  *, *::before, *::after { box-sizing: border-box; }
-  html { height: 100%; -webkit-text-size-adjust: 100%; }
+  *, *::before, *::after { box-sizing: border-box; min-width: 0; }
+  html { -webkit-text-size-adjust: 100%; }
   body {
     margin: 0;
-    min-height: 100%;
-    min-height: 100svh;
-    display: flex;
-    align-items: center;
-    justify-content: center;
     background: var(--paper);
-    color: var(--oxblood);
-    font-family: "EB Garamond", Garamond, "Times New Roman", serif;
+    color: var(--ink);
+    font: 400 1.1875rem/1.62 "EB Garamond", Garamond, "Times New Roman", serif;
     text-rendering: optimizeLegibility;
     -webkit-font-smoothing: antialiased;
     font-kerning: normal;
-    padding: max(2.5rem, env(safe-area-inset-top)) 1.5rem max(2.5rem, env(safe-area-inset-bottom));
+    font-variant-ligatures: common-ligatures;
+    overflow-x: clip;
   }
-  main { text-align: center; max-width: 40rem; }
+  .page {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: max(3.5rem, env(safe-area-inset-top)) max(1.4rem, env(safe-area-inset-right)) max(2.5rem, env(safe-area-inset-bottom)) max(1.4rem, env(safe-area-inset-left));
+  }
+  header { text-align: center; }
   h1 {
     margin: 0;
-    font-family: "Playfair Display", "Didot", "Bodoni 72", Georgia, serif;
-    font-weight: 400;
-    font-size: clamp(3.4rem, 15vw, 7.5rem);
-    line-height: 1;
-    letter-spacing: -0.012em;
+    font-family: "Playfair Display", "Bodoni 72", Didot, Georgia, serif;
+    font-weight: 900;
+    font-size: clamp(3.6rem, 16.5vw, 10.5rem);
+    line-height: .92;
+    letter-spacing: -0.045em;
+    word-spacing: 0.05em;
+    white-space: nowrap;
   }
   h1 em { font-style: italic; }
   .tagline {
-    margin: 1.1em auto 0;
-    max-width: 22em;
-    color: var(--rose);
-    font-size: clamp(1.15rem, 3.6vw, 1.5rem);
+    margin: .9rem auto 0;
+    color: var(--soft);
+    font-size: clamp(1.1rem, 2.6vw, 1.4rem);
+    font-style: italic;
     line-height: 1.35;
     text-wrap: balance;
   }
-  .rule {
-    width: 2.5rem;
+  main {
+    display: grid;
+    gap: 2.75rem;
+    margin-top: clamp(2.75rem, 6vw, 4.75rem);
+  }
+  figure { margin: 0; }
+  figure img {
+    display: block;
+    width: 100%;
+    max-width: 30rem;
+    height: auto;
+    margin: 0 auto;
+    aspect-ratio: 664 / 1073;
+    background: #e9e2dc;
+  }
+  .letter { max-width: 34rem; margin: 0 auto; }
+  .letter p { margin: 0 0 1.05em; hanging-punctuation: first; }
+  .letter .hello { font-style: italic; }
+  .letter .xo { margin-top: 1.6em; color: var(--red); font-style: italic; letter-spacing: .04em; }
+  footer {
+    margin-top: clamp(3.5rem, 8vw, 6rem);
+    text-align: center;
+  }
+  footer::before {
+    content: "";
+    display: block;
+    width: 2.75rem;
     height: 1px;
-    margin: 2.6rem auto 2.1rem;
-    border: 0;
-    background: var(--rose);
-    opacity: 0.55;
+    margin: 0 auto 1.9rem;
+    background: var(--ink);
+    opacity: .35;
   }
-  .contact {
-    margin: 0;
-    font-size: clamp(1.05rem, 2.8vw, 1.2rem);
-    letter-spacing: 0.02em;
+  footer a {
+    color: var(--red);
+    font-size: 1.15rem;
+    letter-spacing: .02em;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: .22em;
   }
-  .contact a {
-    color: inherit;
-    text-decoration: none;
-    background-image: linear-gradient(currentColor, currentColor);
-    background-size: 100% 1px;
-    background-position: 0 100%;
-    background-repeat: no-repeat;
-    padding-bottom: 0.1em;
-    transition: color .2s ease;
+  footer a:hover { color: var(--ink); }
+  a:focus-visible { outline: 1px solid var(--red); outline-offset: 5px; }
+  ::selection { background: var(--red); color: var(--paper); }
+  @media (min-width: 860px) {
+    main {
+      grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+      gap: clamp(3rem, 6vw, 5.5rem);
+      align-items: start;
+    }
+    figure img { margin: 0 0 0 auto; }
+    .letter { margin: 0; padding-top: .35rem; }
   }
-  .contact a:hover, .contact a:focus-visible { color: var(--rose); }
-  .contact a:focus-visible { outline: 1px solid var(--rose); outline-offset: 4px; }
-  ::selection { background: var(--oxblood); color: var(--paper); }
 </style>
 </head>
 <body>
-<main>
-  <h1>Lovers <em>Only</em></h1>
-  <p class="tagline">a journal of love poetry and things that taste like love poetry</p>
-  <hr class="rule">
-  <p class="contact"><a href="mailto:yes@loversonly.xyz">yes@loversonly.xyz</a></p>
-</main>
+<div class="page">
+  <header>
+    <h1>Lovers <em>Only</em></h1>
+    <p class="tagline">a journal of love poetry and things that taste like love poetry</p>
+  </header>
+  <main>
+    <figure>
+      <img src="lovers-only.jpg" width="664" height="1073" alt="A white lace bustier, pearls and crosses, and a belt buckle that reads LOVERS ONLY">
+    </figure>
+    <article class="letter">
+      <p class="hello">Hello dears,</p>
+      <p><em>Lovers Only</em> is by and for lovers. Love poetry, words of tenderness, eros, the frivolity of desire always seemed second class to us, relegated to the bottom of the slush piles, another silly love song. But it’s within the hard, wet thrall of love and lust when we most want to write poetry, songs, make objects of affection for our objects of affection. Tap into the narcotic magic of language to lure, seduce, entice, for an evening of pleasure and/or a lifetime of devotion.</p>
+      <p>We’ve invited friends and lovers, admired luminaries and the loose scatter of our beloved communities for this inaugural issue (yes, we hope for another; there’s enough love out there for sure). This is our love letter, as all writing and art-making, in its deepest heart, is always an act of love.</p>
+      <p>A journal founded by us, devoted solely to love poetry and things that behave like love poetry. Personal, passionate and diverse: erotic love, friendship, kinship, heartbreak, devotion, care, grief, love of place and the more-than-human. No requirement whatsoever that a contributor call themselves a poet.</p>
+      <p class="xo">xoxoxoxo</p>
+    </article>
+  </main>
+  <footer>
+    <a href="mailto:yes@loversonly.xyz">yes@loversonly.xyz</a>
+  </footer>
+</div>
 </body>
 </html>
