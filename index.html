@@ -20,7 +20,7 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Playfair+Display:ital,wght@0,800;1,800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Playfair+Display:ital,wght@0,800;1,500;1,800&display=swap" rel="stylesheet">
 <style>
   :root {
     color-scheme: light;
@@ -83,7 +83,16 @@
   }
   .letter { max-width: 34rem; margin: 0 auto; }
   .letter p { margin: 0 0 1.05em; hanging-punctuation: first; }
-  .letter .hello { font-style: italic; }
+  .letter .hello {
+    margin-bottom: .7em;
+    color: var(--oxblood);
+    font-family: "Playfair Display", Georgia, serif;
+    font-style: italic;
+    font-weight: 500;
+    font-size: clamp(1.6rem, 4.2vw, 2.1rem);
+    line-height: 1.1;
+    letter-spacing: -0.01em;
+  }
   .letter .xo { margin-top: 1.6em; color: var(--oxblood); font-style: italic; letter-spacing: .04em; }
   footer { justify-self: stretch; width: 100%; margin-top: 1.5rem; text-align: center; }
   footer::before {
@@ -118,7 +127,7 @@
     figure img { max-width: none; }
     header { grid-area: head; margin-bottom: 1.5rem; }
     h1 { font-size: clamp(4.6rem, 8.2vw, 7rem); }
-    .letter { grid-area: letter; max-width: none; margin: 0; }
+    .letter { grid-area: letter; max-width: none; margin: -0.2rem 0 0; }
     footer { grid-area: foot; margin-top: 2.5rem; }
   }
 </style>
