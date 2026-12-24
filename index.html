@@ -20,15 +20,16 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Playfair+Display:ital,wght@0,800;1,500;1,800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Playfair+Display:ital,wght@0,800;1,800&display=swap" rel="stylesheet">
 <style>
   :root {
     color-scheme: light;
     --blush: #f6dfe2;
     --oxblood: #751c2e;
-    --brown: #3b2522;
+    --brown: #2a1917;
+    --ink: #17121a;
+    --red: #c8102e;
     --soft: #7c5257;
-    --link: #120d0d;
   }
   *, *::before, *::after { box-sizing: border-box; min-width: 0; }
   html { -webkit-text-size-adjust: 100%; }
@@ -53,7 +54,7 @@
   header { text-align: center; }
   h1 {
     margin: 0;
-    color: var(--oxblood);
+    color: var(--ink);
     font-family: "Playfair Display", "Bodoni 72", Didot, Georgia, serif;
     font-weight: 800;
     font-size: clamp(3.6rem, 16.5vw, 10.5rem);
@@ -62,7 +63,7 @@
     word-spacing: 0.05em;
     white-space: nowrap;
   }
-  h1 em { font-style: italic; }
+  h1 em { font-style: italic; color: var(--red); }
   .tagline {
     margin: 1.25rem auto 0;
     color: var(--oxblood);
@@ -84,16 +85,13 @@
   .letter { max-width: 34rem; margin: 0 auto; }
   .letter p { margin: 0 0 1.05em; hanging-punctuation: first; }
   .letter .hello {
-    margin-bottom: .7em;
-    color: var(--oxblood);
-    font-family: "Playfair Display", Georgia, serif;
+    margin-bottom: .55em;
+    color: var(--ink);
     font-style: italic;
-    font-weight: 500;
-    font-size: clamp(1.6rem, 4.2vw, 2.1rem);
+    font-size: 1.6em;
     line-height: 1.1;
-    letter-spacing: -0.01em;
   }
-  .letter .xo { margin-top: 1.6em; color: var(--oxblood); font-style: italic; letter-spacing: .04em; }
+  .letter .xo { margin-top: 1.6em; color: var(--red); font-style: italic; letter-spacing: .04em; }
   footer { justify-self: stretch; width: 100%; margin-top: 1.5rem; text-align: center; }
   footer::before {
     content: "";
@@ -105,16 +103,16 @@
     opacity: .4;
   }
   footer a {
-    color: var(--link);
+    color: var(--red);
     font-size: 1.15rem;
     letter-spacing: .02em;
     text-decoration: underline;
     text-decoration-thickness: 1px;
     text-underline-offset: .22em;
   }
-  footer a:hover { color: var(--oxblood); }
+  footer a:hover { color: var(--ink); }
   a:focus-visible { outline: 1px solid var(--oxblood); outline-offset: 5px; }
-  ::selection { background: var(--oxblood); color: var(--blush); }
+  ::selection { background: var(--red); color: var(--blush); }
   @media (min-width: 860px) {
     .page {
       grid-template-columns: minmax(0, 4fr) minmax(0, 6fr);
@@ -126,7 +124,7 @@
     figure { grid-area: photo; position: sticky; top: 2.5rem; }
     figure img { max-width: none; }
     header { grid-area: head; margin-bottom: 1.5rem; }
-    h1 { font-size: clamp(4.6rem, 8.2vw, 7rem); }
+    h1 { font-size: clamp(5rem, 10vw, 8.75rem); }
     .letter { grid-area: letter; max-width: none; margin: -0.2rem 0 0; }
     footer { grid-area: foot; margin-top: 2.5rem; }
   }
