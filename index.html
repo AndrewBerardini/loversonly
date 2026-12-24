@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Lovers Only · a journal of love poetry</title>
-<meta name="claude:search" content="A one-page website for a journal of love poetry. A heavy black serif masthead with an italic second word, a short tagline, a photograph of a white lace bridal outfit with a belt buckle, a short manifesto letter and a contact email, on a blush-pink ground with an oxblood masthead.">
+<meta name="claude:search" content="A one-page website for a journal of love poetry. A heavy oxblood Garamond masthead with an italic second word, set on a rumpled pink cotton sheet folded down,, a short tagline, a photograph of a white lace bridal outfit with a belt buckle, a short manifesto letter and a contact email, on a blush-pink ground with an oxblood masthead.">
 <meta name="description" content="A journal of love poetry and things that taste like love poetry.">
 <meta name="theme-color" content="#f6dfe2">
 <meta property="og:type" content="website">
@@ -20,7 +20,7 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Playfair+Display:ital,wght@0,800;1,800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,800;1,400;1,800&display=swap" rel="stylesheet">
 <style>
   :root {
     color-scheme: light;
@@ -28,7 +28,6 @@
     --oxblood: #751c2e;
     --brown: #2a1917;
     --ink: #17121a;
-    --red: #c8102e;
     --soft: #7c5257;
   }
   *, *::before, *::after { box-sizing: border-box; min-width: 0; }
@@ -52,37 +51,30 @@
     padding: 0 max(1.4rem, env(safe-area-inset-right)) max(2.5rem, env(safe-area-inset-bottom)) max(1.4rem, env(safe-area-inset-left));
   }
   header {
-    margin: 0 calc(50% - 50vw);
-    padding-top: max(3rem, env(safe-area-inset-top));
-    background-color: #fffbf8;
-    box-shadow: 0 10px 16px -10px rgba(90, 25, 35, .32);
+    margin: 0 calc(50% - 50vw) -6px;
     text-align: center;
   }
-  .sheet { padding: 0 1.4rem 2.4rem; }
-  .hem {
-    height: 22px;
-    border-top: 1px solid rgba(117, 28, 46, .14);
-    background-color: #f6eeea;
-    background-image: linear-gradient(#ede2dc, #fbf6f3 50%, #f0e5e0);
+  .sheet {
+    padding: max(3rem, env(safe-area-inset-top)) 1.4rem 2.2rem;
+    background: var(--blush) url("sheet.jpg") center bottom / 2400px auto no-repeat;
   }
-  .hem::before {
-    content: "";
-    display: block;
-    padding-top: 10px;
-    border-bottom: 1px dashed rgba(117, 28, 46, .32);
+  .hem {
+    height: 84px;
+    margin-bottom: -28px;
+    background: url("sheet-fold.png") center top / 2400px 84px no-repeat;
   }
   h1 {
     margin: 0;
-    color: var(--ink);
-    font-family: "Playfair Display", "Bodoni 72", Didot, Georgia, serif;
+    color: var(--oxblood);
+    font-family: "EB Garamond", Garamond, "Times New Roman", serif;
     font-weight: 800;
-    font-size: clamp(3.6rem, 16.5vw, 10.5rem);
-    line-height: .92;
+    font-size: clamp(3.8rem, 18vw, 10.5rem);
+    line-height: .9;
     letter-spacing: -0.045em;
-    word-spacing: 0.05em;
+    word-spacing: 0.06em;
     white-space: nowrap;
   }
-  h1 em { font-style: italic; color: var(--red); }
+  h1 em { font-style: italic; }
   .tagline {
     margin: 1.25rem auto 0;
     color: var(--oxblood);
@@ -110,7 +102,7 @@
     font-size: 1.6em;
     line-height: 1.1;
   }
-  .letter .xo { margin-top: 1.6em; color: var(--red); font-style: italic; letter-spacing: .04em; }
+  .letter .xo { margin-top: 1.6em; color: var(--oxblood); font-style: italic; letter-spacing: .04em; }
   footer { justify-self: stretch; width: 100%; margin-top: 1.5rem; text-align: center; }
   footer::before {
     content: "";
@@ -122,7 +114,7 @@
     opacity: .4;
   }
   footer a {
-    color: var(--red);
+    color: var(--oxblood);
     font-size: 1.15rem;
     letter-spacing: .02em;
     text-decoration: underline;
@@ -131,7 +123,7 @@
   }
   footer a:hover { color: var(--ink); }
   a:focus-visible { outline: 1px solid var(--oxblood); outline-offset: 5px; }
-  ::selection { background: var(--red); color: var(--blush); }
+  ::selection { background: var(--oxblood); color: var(--blush); }
   @media (min-width: 860px) {
     .page {
       grid-template-columns: minmax(0, 4fr) minmax(0, 6fr);
@@ -142,8 +134,8 @@
     }
     figure { grid-area: photo; position: sticky; top: 2.5rem; }
     figure img { max-width: none; }
-    header { grid-area: head; margin-bottom: 1.5rem; }
-    h1 { font-size: clamp(5rem, 10vw, 8.75rem); }
+    header { grid-area: head; margin-bottom: 1rem; }
+    h1 { font-size: clamp(5.5rem, 10.5vw, 9.5rem); }
     .letter { grid-area: letter; max-width: none; margin: -0.2rem 0 0; }
     footer { grid-area: foot; margin-top: 2.5rem; }
   }
