@@ -20,7 +20,7 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Playfair+Display:ital,wght@0,900;1,900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Playfair+Display:ital,wght@0,800;1,800&display=swap" rel="stylesheet">
 <style>
   :root {
     color-scheme: light;
@@ -55,7 +55,7 @@
     margin: 0;
     color: var(--oxblood);
     font-family: "Playfair Display", "Bodoni 72", Didot, Georgia, serif;
-    font-weight: 900;
+    font-weight: 800;
     font-size: clamp(3.6rem, 16.5vw, 10.5rem);
     line-height: .92;
     letter-spacing: -0.045em;
@@ -64,7 +64,7 @@
   }
   h1 em { font-style: italic; }
   .tagline {
-    margin: .9rem auto 0;
+    margin: 1.25rem auto 0;
     color: var(--soft);
     font-size: clamp(1.1rem, 2.6vw, 1.4rem);
     font-style: italic;
@@ -109,16 +109,14 @@
   @media (min-width: 860px) {
     .page {
       grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
-      grid-template-areas: "photo head" "photo letter" "foot foot";
+      grid-template-areas: "head head" "photo letter" "foot foot";
       column-gap: clamp(3rem, 6vw, 5.5rem);
-      row-gap: 2.25rem;
+      row-gap: 2.5rem;
       align-items: start;
     }
     figure { grid-area: photo; position: sticky; top: 2.5rem; }
     figure img { max-width: none; }
-    header { grid-area: head; text-align: left; }
-    h1 { font-size: clamp(4.4rem, 7.6vw, 6.5rem); }
-    .tagline { margin-left: 0; }
+    header { grid-area: head; margin-bottom: 1.5rem; }
     .letter { grid-area: letter; margin: 0; }
     footer { grid-area: foot; margin-top: 2.5rem; }
   }
