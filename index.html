@@ -49,9 +49,28 @@
     gap: 2.5rem;
     max-width: 1180px;
     margin: 0 auto;
-    padding: max(3.25rem, env(safe-area-inset-top)) max(1.4rem, env(safe-area-inset-right)) max(2.5rem, env(safe-area-inset-bottom)) max(1.4rem, env(safe-area-inset-left));
+    padding: 0 max(1.4rem, env(safe-area-inset-right)) max(2.5rem, env(safe-area-inset-bottom)) max(1.4rem, env(safe-area-inset-left));
   }
-  header { text-align: center; }
+  header {
+    margin: 0 calc(50% - 50vw);
+    padding-top: max(3rem, env(safe-area-inset-top));
+    background-color: #fffbf8;
+    box-shadow: 0 10px 16px -10px rgba(90, 25, 35, .32);
+    text-align: center;
+  }
+  .sheet { padding: 0 1.4rem 2.4rem; }
+  .hem {
+    height: 22px;
+    border-top: 1px solid rgba(117, 28, 46, .14);
+    background-color: #f6eeea;
+    background-image: linear-gradient(#ede2dc, #fbf6f3 50%, #f0e5e0);
+  }
+  .hem::before {
+    content: "";
+    display: block;
+    padding-top: 10px;
+    border-bottom: 1px dashed rgba(117, 28, 46, .32);
+  }
   h1 {
     margin: 0;
     color: var(--ink);
@@ -133,8 +152,11 @@
 <body>
 <div class="page">
   <header>
-    <h1>Lovers <em>Only</em></h1>
-    <p class="tagline">a journal of love poetry and things that taste like love poetry</p>
+    <div class="sheet">
+      <h1>Lovers <em>Only</em></h1>
+      <p class="tagline">a journal of love poetry and things that taste like love poetry</p>
+    </div>
+    <div class="hem"></div>
   </header>
   <figure>
     <img src="lovers-only.jpg" width="664" height="890" alt="A white lace bustier, pearls and crosses, and a belt buckle that reads LOVERS ONLY">
