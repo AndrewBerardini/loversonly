@@ -85,7 +85,7 @@
   .letter p { margin: 0 0 1.05em; hanging-punctuation: first; }
   .letter .hello { font-style: italic; }
   .letter .xo { margin-top: 1.6em; color: var(--oxblood); font-style: italic; letter-spacing: .04em; }
-  footer { margin-top: 1.5rem; text-align: center; }
+  footer { justify-self: stretch; width: 100%; margin-top: 1.5rem; text-align: center; }
   footer::before {
     content: "";
     display: block;
@@ -117,7 +117,7 @@
     figure { grid-area: photo; position: sticky; top: 2.5rem; }
     figure img { max-width: none; }
     header { grid-area: head; margin-bottom: 1.5rem; }
-    .letter { grid-area: letter; margin: 0; }
+    .letter { grid-area: letter; max-width: none; margin: 0; }
     footer { grid-area: foot; margin-top: 2.5rem; }
   }
 </style>
